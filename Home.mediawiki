@@ -1,9 +1,2 @@
 Welcome to the usdb_dl wiki!
 
-{|-
-|Hello
-|World
-|-
-| colspan="2" | one col
-|-
-|}
