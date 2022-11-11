@@ -6,6 +6,11 @@ on [USDB](http://usdb.animux.de) can include these tags to specify which online
 resources, like sound and image files, are needed and how they should be processed to
 make a complete song folder. It further correctly handles duets by adding `P1` and `P2` in the appropriate places when the song is a duet.
 
+## Creation
+
+Under _Tools_ > _Create Meta Tags_ there is a dialog to help with the writing of meta tags. It will guide you through all possible tag values as well as handle URL escaping and shortening.
+It will also show if the resulting `#VIDEO` tag is too long and would be truncated by USDB. If that's the case you will have to remove tags or switch to shorter URLs. Consider using images from [fanart.tv](https://www.fanart.tv) or a URL shortener like [tinyurl](https://tinyurl.com/app).
+
 ## Format
 
 Meta tags are stored inside the `#VIDEO` tag of a txt file and are a comma-separated
