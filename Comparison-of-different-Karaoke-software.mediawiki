@@ -3,7 +3,7 @@
 |-
 | new development or fork/redevelopment? || &nbsp; || initial development || fork of UltraStar || fork of UltraStar deluxe || redevelopment (English), multiplatform support || "fork of UltraStar/UltraStar deluxe) a.k.a ""Spanish Mod""" || new development in C# || independent project || new development in Unity/C#
 |-
-| License || &nbsp; || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || &nbsp; || [https://github.com/UltraStar-Deluxe/USDX/blob/master/LICENSE GNU GPL v2.0] || [https://github.com/ultrastares/ultrastar-worldparty/blob/master/LICENSE GNU GPL v3.0] || [https://github.com/Vocaluxe/Vocaluxe/blob/develop/LICENSE.txt GNU GPL v3.0] || [https://github.com/performous/performous/blob/master/LICENSE.md GNU GPL v2 or later] || [https://github.com/UltraStar-Deluxe/Play/blob/master/LICENSE MIT]
+| License || &nbsp; || ? || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || [https://github.com/UltraStar-Deluxe/USDX/blob/master/LICENSE GNU GPL v2.0] || [https://github.com/ultrastares/ultrastar-worldparty/blob/master/LICENSE GNU GPL v3.0] || [https://github.com/Vocaluxe/Vocaluxe/blob/develop/LICENSE.txt GNU GPL v3.0] || [https://github.com/performous/performous/blob/master/LICENSE.md GNU GPL v2 or later] || [https://github.com/UltraStar-Deluxe/Play/blob/master/LICENSE MIT]
 |-
 | Initiator, main developer(s) || &nbsp; || Patrik Cebula ("Corvus5") || Jay Binks ("jaybinks"), Dirk Dunger ("blindy"), Alexander Eckart ("brunzel"), "eddie-0815", Mike Gränz ("mog"), Tobias Gunkel ("tobigun"), "mota", Alexander S. ("s_alexander"), Karl-Michael Schindler ("mischi"), Philipp Steinhardt ("whiteshark"), Stefan Ludowicy ("basisbit") || Alexander Eckart ("brunzel") || ? || ? || Alexander Eckart ("brunzel") || ? || Stefan Ludowicy ("basisbit"), "achimmihca"
 |-
@@ -17,17 +17,17 @@
 |-
 | Programming language || &nbsp; || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || C# || C++ || Unity/C#
 |-
-| Code language || &nbsp; || Polish || Polish || Polish || English || ? || English || ? || English
+| Code language || &nbsp; || Polish || Polish || Polish || English || English || English || English || English
 |-
 | Supported OS || Windows || yes || yes || yes || yes || yes || yes || Windows XP or better || yes
 |-
-| &nbsp; || macOS || no || no || no || yes ||  || no || OSX 10.6 or newer || yes
+| &nbsp; || macOS || no || no || no || yes || no || no || OSX 10.6 or newer || yes
 |-
-| &nbsp; || Linux || no || no || no || yes || yes || yes (no official support) || Ubuntu, Debian, ArchLinux || yes
+| &nbsp; || Linux || no || no || no || yes || yes || yes (but no official support) || Ubuntu, Debian, ArchLinux || yes
 |-
-| &nbsp; || others || no || no || no || no || no || no || no || Android, iOS, …
+| &nbsp; || others || Android || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || Android, iOS, …
 |-
-| Status || &nbsp; || discontinued || discontinued || discontinued || low activity (bugfixes, small improvements, FFMPEG updates) || ? || low activity || low activity || high activity
+| Status || &nbsp; || discontinued || discontinued || discontinued || low activity (last commit 2022-11-12) || low activity (last commit 2021-04-11) || low activity (last commit 2022-10-29) || low activity (last commit 2022-10-10) || high activity (last commit: 2022-11-03)
 |-
 | Translations (UI) || &nbsp; || Croatian, French, Dutch, Polish, Lithuanian, Slovene, Czech, Finnish, Italian, Catalan, English, Portuguese, Slovak, Galician, Swedish, Turkish, Norwegian, German, Spanish, Russian || Croatian, French, Dutch, Polish, Slovene, Icelandic, Czech, Finnish, Italian, Cataln, Greek, English, Portuguese, Serbian, Slovak, Swedish, Norwegian, Chinese (simplified), Danish, German, Japanese, Spanish, Russian, Hungarian, Basque (Euskara) || ? || ? || ? || ? || ? || ?
 |-
