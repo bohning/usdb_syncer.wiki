@@ -1,0 +1,127 @@
+{| class="wikitable"
+! Feature vs. Karaoke software !! &nbsp; !! UltraStar !! UltraStar deluxe (USDX) < v1.1 !! UltraStar deluxe CMD !! UltraStar deluxe (USDX) > 1.1 !! UltraStar World Party !! Vocaluxe !! Performous !! UltraStar Play
+|-
+| new development or fork/redevelopment? || &nbsp; || initial development || fork of UltraStar || fork of UltraStar deluxe || redevelopment (English), multiplatform support || "fork of UltraStar/UltraStar deluxe) a.k.a ""Spanish Mod""" || new development in C# || independent project || new development in Unity/C#
+|-
+| License || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || GNU GPL v2 or later || MIT
+|-
+| Initiator, main developer(s) || &nbsp; || Corvus5 || basisbit, brian-ch, brunzelchen, canni0, k-m_schindler, whiteshark0, b1indy, b_krueger, davidus01, eddie-0815, hawkear, jaybinks, joachimd, lotanrm, mezzox, mogguh, mota23, nexus89, rudi_s, s_alexander, tobigun || brunzel || ? || ? || brunzel || ? || basisbit, achimmica
+|-
+| Development timeframe || &nbsp; || 2005-2013 || ? || -2013 || ? || -today || 2012-today || 2009-today || 2020-today
+|-
+| Website || &nbsp; || ? || ? || ? || usdx.eu || ultrastar-es.org || vocaluxe.org || performous.org || ultrastar-play.com
+|-
+| Code repository || &nbsp; || Sourceforge || Sourceforge / github.com/USDX/USDX || Sourceforge / Github || Sourceforge / github.com/USDX || github.com/ultrastares/ultrastar-worldparty || github.com/Vocaluxe/Vocaluxe || ? || ?
+|-
+| Latest stable release || &nbsp; || 0.7.0 (0.8.2?) || 1.01a (2007-12-23) || r9.22 (2013-02-11) || 2020.4.0 (2020-04) || 21.02 (2021-02) || 0.41 () || 1.2.0 (2022-03-27) || 0.7 ()
+|-
+| Programming language || &nbsp; || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || C# || C++ || Unity/C#
+|-
+| Code language || &nbsp; || Polish || Polish || Polish || English || ? || English || ? || English
+|-
+| Supported OS || Windows || yes || yes || yes || yes || yes || yes || Windows XP or better || yes
+|-
+| &nbsp; || macOS || no || no || no || yes ||  || no || OSX 10.6 or newer || yes
+|-
+| &nbsp; || Linux || no || no || no || yes || yes || yes (no official support) || Ubuntu, Debian, ArchLinux || yes
+|-
+| &nbsp; || others || no || no || no || no || no || no || no || Android, iOS, …
+|-
+| Status || &nbsp; || discontinued || discontinued || discontinued || low activity (bugfixes, small improvements, FFMPEG updates) || ? || low activity || low activity || high activity
+|-
+| Translations (UI) || &nbsp; || Croatian, French, Dutch, Polish, Lithuanian, Slovene, Czech, Finnish, Italian, Catalan, English, Portuguese, Slovak, Galician, Swedish, Turkish, Norwegian, German, Spanish, Russian || Croatian, French, Dutch, Polish, Slovene, Icelandic, Czech, Finnish, Italian, Cataln, Greek, English, Portuguese, Serbian, Slovak, Swedish, Norwegian, Chinese (simplified), Danish, German, Japanese, Spanish, Russian, Hungarian, Basque (Euskara) || ? || ? || ? || ? || ? || ?
+|-
+| Difficulty levels || &nbsp; || ? || ? || ? || easy, medium, difficult || ? || ? || ? || ?
+|-
+| Theme support || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+|-
+| Playlist support || &nbsp; || ? || ? || ? || yes || ? || yes ||  || 
+|-
+| Max. number of simultaneous singers || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| Challenge/Party mode || &nbsp; || ? || ? || yes || yes || ? || ? || ? || ?
+|-
+| Sing modi (extensibility) || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| Medley support || &nbsp; || ? || ? || yes || yes || ? || ? || ? || ?
+|-
+| Duets support (P1/P2) || &nbsp; || ? || ? || yes || yes || ? || ? || ? || ?
+|-
+| Freestyle notes support (F) || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+|-
+| Golden notes support (*) || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+|-
+| Rap notes support (R) || &nbsp; || ? || ? || ? || no || ? || yes || ? || ?
+|-
+| Song editor || &nbsp; || ? || ? || ? || yes || ? || no || via Composer || yes
+|-
+| MIDI import || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+|-
+| Jukebox mode || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+|-
+| Highscores || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| Song formats || &nbsp; || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt, SingStar XML, Frets on Fire, StepMania || UltraStar txt
+|-
+| Supported text file encodings || CP1252 || yes (default) || yes (default) || yes (default) || yes || ? || yes || yes || issues
+|-
+| &nbsp; || UTF8 || ? || ? || issues (only ASCII subset) || yes (default) || ? || no || yes || yes
+|-
+| &nbsp; || UTF8-BOM || ? || ? || ? || yes || ? || yes (default) || yes || yes
+|-
+| &nbsp; || UTF16-LE-BOM || ? || ? || ? || ? || ? || yes || no || yes
+|-
+| &nbsp; || UTF16-BE-BOM || ? || ? || ? || ? || ? || yes || no || yes
+|-
+| &nbsp; || others ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Supported audio containers/formats (file suffix) || MPEG-1/2 Audio Layer III (.mp3) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate)
+|-
+| &nbsp; || Xiph.org Ogg (.ogg) || ? || ? || yes || Vorbis, Theora, Speex, FLAC, Dirac, Opus (and others)? || ? || yes || yes || yes
+|-
+| &nbsp; || Microsoft RIFF WAVE (.wav) || ? || ? || ? || yes || ? || ? || ? || ?
+|-
+| &nbsp; || IETF Opus (.opus) || ? || ? || no || Opus? || ? || yes || yes || ?
+|-
+| &nbsp; || MPEG MP4 (.m4a) || ? || ? || no || MPEG-4 Part 3, AAC, MP3, MP2, MP1? || ? || ? || yes || ?
+|-
+| &nbsp; || Google WebM (.webm) || ? || ? || no || Vorbis, Opus? || ? || ? || ? || ?
+|-
+| &nbsp; || Matroska Audio (.mka) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || others || ? || ? || ? || audio track from video file || ? || ? || ? || ?
+|-
+| Supported video containers/formats (file suffix) || MPEG MP4 (.mp4, .m4v) || ? || ? || ? || H.265, H.264, MPEG-4 Part 2, MPEG-2/1 Video? || ? || ? || ? || ?
+|-
+| &nbsp; || MPEG-1/MPEG-2 (.mpg, .mpeg, .ps) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || Microsoft Audio Video Interleave (.avi) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || DivX Media Format (.divx) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || Google WebM (.webm) || ? || ? || ? || VP8, VP9, AV1 || ? || ? || ? || ?
+|-
+| &nbsp; || Xiph.org Ogg (.ogv) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || Adobe Flash Video (.flv) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || Apple Quicktime (.mov, .qt) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || Matroska (.mkv) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || DVD Forum Video Object (.vob) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || DVD Forum Enhanced VOB (.evo) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || BDAV MPEG-2 (.m2ts, .mts) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || others || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| Supported cover/background filetypes || JPEG (.jpg) || yes || yes || yes || yes || yes || yes || yes || yes
+|-
+| &nbsp; || Portable Network Graphics (.png) || ? || ? || ? || ? || ? || ? || ? || ?
+|-
+| &nbsp; || others || ? || ? || ? || ? || ? || ? || ? || ?
+|}
