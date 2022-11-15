@@ -9,7 +9,7 @@
 |-
 | Development timeframe || &nbsp; || 2005-2013 || ? || -2013 || ? || -today || 2012-today || 2009-today || 2020-today
 |-
-| Website || &nbsp; || ? || ? || ? || usdx.eu || ultrastar-es.org || vocaluxe.org || performous.org || ultrastar-play.com
+| Website || &nbsp; || ? || ? || ? || [https://usdx.eu/ usdx.eu] || [https://ultrastar-es.org/ ultrastar-es.org] || [https://vocaluxe.org vocaluxe.org] || [https://performous.org performous.org] || [https://ultrastar-play.com ultrastar-play.com]
 |-
 | Code repository || &nbsp; || Sourceforge || Sourceforge / github.com/USDX/USDX || Sourceforge / Github || Sourceforge / github.com/USDX || github.com/ultrastares/ultrastar-worldparty || github.com/Vocaluxe/Vocaluxe || ? || ?
 |-
@@ -71,9 +71,9 @@
 |-
 | &nbsp; || UTF8-BOM || ? || ? || ? || yes || ? || yes (default) || yes || yes
 |-
-| &nbsp; || UTF16-LE-BOM || ? || ? || ? || ? || ? || yes || no || yes
+| &nbsp; || UTF16-LE-BOM || ? || ? || ? || no || ? || yes || no || yes
 |-
-| &nbsp; || UTF16-BE-BOM || ? || ? || ? || ? || ? || yes || no || yes
+| &nbsp; || UTF16-BE-BOM || ? || ? || ? || no || ? || yes || no || yes
 |-
 | &nbsp; || others ||  ||  ||  ||  ||  ||  ||  || 
 |-
