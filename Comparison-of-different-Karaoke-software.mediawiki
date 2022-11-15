@@ -19,13 +19,7 @@
 |-
 | Code language || &nbsp; || Polish || Polish || Polish || English || English || English || English || English
 |-
-| Supported OS || Windows || yes || yes || yes || yes || yes || yes || Windows XP or better || yes
-|-
-| &nbsp; || macOS || no || no || no || yes || no || no || OSX 10.6 or newer || yes
-|-
-| &nbsp; || Linux || no || no || no || yes || yes || yes (but no official support) || Ubuntu, Debian, ArchLinux || yes
-|-
-| &nbsp; || others || Android || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || Android, iOS, …
+| Supported OS || Windows || Windows<br />Android || Windows || Windows || Windows<br />OSX<br />Linux || Windows<br /><br />Linux || Windows<br /><br />Linux (no official support) || Windows XP+<br />OSX 10.6+<br />Linux (Ubuntu, Debian, ArchLinux) || Windows<br />OSX<br />Linux<br />Android, iOS, ...
 |-
 | Status || &nbsp; || discontinued || discontinued || discontinued || low activity (last commit 2022-11-12) || low activity (last commit 2021-04-11) || low activity (last commit 2022-10-29) || low activity (last commit 2022-10-10) || high activity (last commit: 2022-11-03)
 |-
@@ -37,7 +31,7 @@
 |-
 | Playlist support || &nbsp; || ? || ? || ? || yes || ? || yes ||  || 
 |-
-| Max. number of simultaneous singers || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
+| Max. number of simultaneous singers || &nbsp; || ? || ? || ? || 6 || ? || ? || ? || 16
 |-
 | Challenge/Party mode || &nbsp; || ? || ? || yes || yes || ? || ? || ? || ?
 |-
