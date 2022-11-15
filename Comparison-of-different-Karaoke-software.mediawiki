@@ -11,7 +11,7 @@
 |-
 | Website || &nbsp; || ? || ? || ? || [https://usdx.eu/ usdx.eu] || [https://ultrastar-es.org/ ultrastar-es.org] || [https://vocaluxe.org vocaluxe.org] || [https://performous.org performous.org] || [https://ultrastar-play.com ultrastar-play.com]
 |-
-| Code repository || &nbsp; || Sourceforge || Sourceforge / github.com/USDX/USDX || Sourceforge / Github || Sourceforge / github.com/USDX || github.com/ultrastares/ultrastar-worldparty || github.com/Vocaluxe/Vocaluxe || ? || ?
+| Code repository || &nbsp; || [https://sourceforge.net/projects/ultrastar/ Sourceforge] || [https://sourceforge.net/projects/ultrastardx/ Sourceforge] / [https://github.com/USDX/USDX Github] || Sourceforge / Github || Sourceforge / github.com/USDX || github.com/ultrastares/ultrastar-worldparty || github.com/Vocaluxe/Vocaluxe || ? || ?
 |-
 | Latest stable release || &nbsp; || 0.7.0 (0.8.2?) || 1.01a (2007-12-23) || r9.22 (2013-02-11) || 2020.4.0 (2020-04) || 21.02 (2021-02) || 0.41 () || 1.2.0 (2022-03-27) || 0.7 ()
 |-
