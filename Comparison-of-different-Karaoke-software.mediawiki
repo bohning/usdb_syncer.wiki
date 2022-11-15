@@ -3,11 +3,11 @@
 |-
 | new development or fork/redevelopment? || &nbsp; || initial development || fork of UltraStar || fork of UltraStar deluxe || redevelopment (English), multiplatform support || "fork of UltraStar/UltraStar deluxe) a.k.a ""Spanish Mod""" || new development in C# || independent project || new development in Unity/C#
 |-
-| License || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || GNU GPL v2 or later || MIT
+| License || &nbsp; || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || &nbsp; || [https://github.com/UltraStar-Deluxe/USDX/blob/master/LICENSE GNU GPL v2.0] || [https://github.com/ultrastares/ultrastar-worldparty/blob/master/LICENSE GNU GPL v3.0] || [https://github.com/Vocaluxe/Vocaluxe/blob/develop/LICENSE.txt GNU GPL v3.0] || [https://github.com/performous/performous/blob/master/LICENSE.md GNU GPL v2 or later] || [https://github.com/UltraStar-Deluxe/Play/blob/master/LICENSE MIT]
 |-
-| Initiator, main developer(s) || &nbsp; || Patrik "Corvus5" Cebula || basisbit, brian-ch, brunzelchen, canni0, k-m_schindler, whiteshark0, b1indy, b_krueger, davidus01, eddie-0815, hawkear, jaybinks, joachimd, lotanrm, mezzox, mogguh, mota23, nexus89, rudi_s, s_alexander, tobigun || brunzel || ? || ? || brunzel || ? || basisbit, achimmica
+| Initiator, main developer(s) || &nbsp; || Patrik Cebula ("Corvus5") || Jay Binks ("jaybinks"), Dirk Dunger ("blindy"), Alexander Eckart ("brunzel"), "eddie-0815", Mike Gränz ("mog"), Tobias Gunkel ("tobigun"), "mota", Alexander S. ("s_alexander"), Karl-Michael Schindler ("mischi"), Philipp Steinhardt ("whiteshark"), Stefan Ludowicy ("basisbit") || Alexander Eckart ("brunzel") || ? || ? || Alexander Eckart ("brunzel") || ? || Stefan Ludowicy ("basisbit"), "achimmihca"
 |-
-| Development timeframe || &nbsp; || 2005-2013 || ? || -2013 || ? || -today || 2012-today || 2009-today || 2020-today
+| Development timeframe || &nbsp; || 2005-2013 || ? || ?-2013 || ? || ?-today || 2012-today || 2009-today || 2020-today
 |-
 | Website || &nbsp; || [http://web.archive.org/web/20130101185909/http://www.ultrastargame.com/ ultrastargame.com] (via archive.org) || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://ultrastar-es.org/ ultrastar-es.org] || [https://vocaluxe.org vocaluxe.org] || [https://performous.org performous.org] || [https://ultrastar-play.com ultrastar-play.com]
 |-
