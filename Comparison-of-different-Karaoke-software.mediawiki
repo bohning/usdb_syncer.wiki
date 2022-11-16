@@ -19,7 +19,7 @@
 |-
 | Code language || &nbsp; || Polish || Polish || Polish || English || English || English || English || English
 |-
-| Supported OS || Windows || Windows<br />Android || Windows || Windows || Windows<br />OSX<br />Linux || Windows<br /><br />Linux || Windows<br /><br />Linux (no official support) || Windows XP+<br />OSX 10.6+<br />Linux (Ubuntu, Debian, ArchLinux) || Windows<br />OSX<br />Linux<br />Android, iOS, ...
+| Supported OS || &nbsp; || Windows<br />Android || Windows || Windows || Windows<br />OSX<br />Linux || Windows<br /><br />Linux || Windows<br /><br />Linux (no official support) || Windows XP+<br />OSX 10.6+<br />Linux (Ubuntu, Debian, ArchLinux) || Windows<br />OSX<br />Linux<br />Android, iOS, ...
 |-
 | Status || &nbsp; || discontinued || discontinued || discontinued || low activity (last commit 2022-11-12) || low activity (last commit 2021-04-11) || low activity (last commit 2022-10-29) || low activity (last commit 2022-10-10) || high activity (last commit: 2022-11-03)
 |-
@@ -29,7 +29,7 @@
 |-
 | Theme support || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
 |-
-| Playlist support || &nbsp; || ? || ? || ? || yes || ? || yes ||  || 
+| Playlist support || &nbsp; || ? || ? || ? || yes || ? || yes || &nbsp; || 
 |-
 | Max. number of simultaneous singers || &nbsp; || ? || ? || ? || 6 || ? || ? || ? || 16
 |-
@@ -59,23 +59,9 @@
 |-
 | Song formats || &nbsp; || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt, SingStar XML, Frets on Fire, StepMania || UltraStar txt
 |-
-| Supported text file encodings || CP1252 || yes (default) || yes (default) || yes (default) || yes || ? || yes || yes || issues
+| Supported text file encodings || &nbsp; || '''CP1252''' || '''CP1252'''<br />(UTF8 only ASCII) || '''CP1252'''<br />(UTF8 only ASCII) || CP1252<br />'''UTF8'''<br />UTF8-BOM || CP1252<br />'''UTF8'''<br />UTF8-BOM || CP1252<br />'''UTF8-BOM'''<br />UTF16-BE-BOM<br />UTF16-LE-BOM || CP1252<br />'''UTF8'''<br />UTF8-BOM || '''UTF8'''<br />UTF8-BOM<br />UTF16-BE-BOM<br />UTF16-LE-BOM
 |-
-| &nbsp; || UTF8 || ? || ? || issues (only ASCII subset) || yes (default) || ? || no || yes || yes
-|-
-| &nbsp; || UTF8-BOM || ? || ? || ? || yes || ? || yes (default) || yes || yes
-|-
-| &nbsp; || UTF16-LE-BOM || ? || ? || ? || no || ? || yes || no || yes
-|-
-| &nbsp; || UTF16-BE-BOM || ? || ? || ? || no || ? || yes || no || yes
-|-
-| &nbsp; || others ||  ||  ||  ||  ||  ||  ||  || 
-|-
-| Supported audio containers/formats (file suffix) || MPEG-1/2 Audio Layer III (.mp3) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate) || yes (constant bitrate)
-|-
-| &nbsp; || Xiph.org Ogg (.ogg) || ? || ? || yes || Vorbis, Theora, Speex, FLAC, Dirac, Opus (and others)? || ? || yes || yes || yes
-|-
-| &nbsp; || Microsoft RIFF WAVE (.wav) || ? || ? || ? || yes || ? || ? || ? || ?
+| Supported audio containers/formats (file suffix) || &nbsp; || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav
 |-
 | &nbsp; || IETF Opus (.opus) || ? || ? || no || Opus? || ? || yes || yes || ?
 |-
