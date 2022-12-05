@@ -1,15 +1,20 @@
 # Meta Tags
 
-The goal of this project is to make adding new songs to your UltraStar collection as
-convenient as possible. To this purpose it introduces the concept of meta tags. Txt files
+In order for the USDB Syncer to automatically create usable song folders, more information
+than what is usually available on USDB is required.
+To this purpose it introduces the concept of meta tags. Txt files
 on [USDB](http://usdb.animux.de) can include these tags to specify which online
 resources, like sound and image files, are needed and how they should be processed to
-make a complete song folder. It further correctly handles duets by adding `P1` and `P2` in the appropriate places when the song is a duet.
+make a complete song folder. Meta tags can also encode other information that would
+normally be stripped when uploading to USDB.
 
 ## Creation
 
-Under _Tools_ > _Create Meta Tags_ there is a dialog to help with the writing of meta tags. It will guide you through all possible tag values as well as handle URL escaping and shortening.
-It will also show if the resulting `#VIDEO` tag is too long and would be truncated by USDB. If that's the case you will have to remove tags or switch to shorter URLs. Consider using images from [fanart.tv](https://www.fanart.tv) or a URL shortener like [tinyurl](https://tinyurl.com/app).
+Under _Tools_ > _Create Meta Tags_ there is a dialog to help with the writing of meta tags.
+It will guide you through all possible tag values as well as handle URL escaping and shortening.
+It will also show if the resulting `#VIDEO` tag is too long and would be truncated by USDB.
+If that's the case you will have to remove tags or switch to shorter URLs.
+Consider using images from [fanart.tv](https://www.fanart.tv) or a URL shortener like [tinyurl](https://tinyurl.com/app).
 
 ## Format
 
@@ -22,7 +27,6 @@ their allowed values.
 | -------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | Audio resource             | `a`           | YouTube id (preferred) or URL (use audio from this source)                                                                    | `a=1k8craCGpgs`                                                                                                               |
 | Video resource             | `v`           | YouTube id (preferred) or URL (if `a` is not present, use audio+video from this source, otherwise use video from this source) | `v=yCC_b5WHLX0`,<br />`v=vimeo.com/163118371`                                                                                 |
-| Video trimming             | `v-trim`      | Integers (frames), seconds.milliseconds or minutes:seconds.milliseconds: `start-end`                                          | `trim=10-5768`,<br />`trim=10-`,<br />`trim=-5768`,<br />`trim=00:04.120-`,<br />`trim=-05:02.960`                            |
 | Video cropping             | `v-crop`      | Integers: `left-right-top-bottom`                                                                                             | `v-crop=0-0-120-120` (e.g. remove top and bottom black bars),<br />`v-crop=50-50-0-0` (e.g. remove left and right black bars) |
 | Cover resource             | `co`          | fanart.tv id (preferred) or URL                                                                                               | `co=dont-stop-believin-60c8e39272ab9.jpg`                                                                                     |
 | Protocol of cover URL      | `co-protocol` | `http`                                                                                                                        | `co-protocol=http`                                                                                                            |
@@ -36,17 +40,26 @@ their allowed values.
 | Background resizing        | `bg-resize`   | Integers (Pixels): `width-height`                                                                                             | `bg-resize=1920-1080`                                                                                                         |
 | Name of 1. singer (duets)  | `p1`          | Name or e.g. P1                                                                                                               | `p1=Elton John`                                                                                                               |
 | Name of 2. singer (duets)  | `p2`          | Name or e.g. P2                                                                                                               | `p2=Kiki Dee`                                                                                                                 |
+| Preview start              | `preview`     | Decimal number (seconds)                                                                                                      | `preview=12.3`                                                                                                                |
+| Medley                     | `medley`      | Integers (beats): `start-end`                                                                                                 | `medley=1512-2789`                                                                                                            |
 
-Since some characters have a special meaning (`#`, `:`, `,`) or are forbidden (`/`) and since there is a certain maximum line length (~170 characters), there are certain conventions:
+Since some characters have a special meaning (`#`, `:`, `,`) and there is a maximum
+line length (~170 characters), there are certain conventions:
 
 1. URLs must not contain the protocol name. E.g. if the URL is `https://www.wikipedia.org`,
    the tag value should be `www.wikipedia.org`. The assumed protocol is `https`. If the
    URL should require a different one, the `-protocol` tags can be used, e.g.
    `co-protocol=http`.
-2. URLs may not contain commas (`,`) or colons (`:`)
-3. Links to videos from YouTube and images from <https://fanart.tv> only require an id.
+2. Links to videos from YouTube and images from <https://fanart.tv> only require an id.
    E.g. if the video URL is `https://www.youtube.com/watch?v=dQw4w9WgXcQ`,
    `v=dQw4w9WgXcQ` would be sufficient as a tag.
+3. Special characters must be escaped according to the table below.
+
+| Character | Replacement |
+| --------- | ----------- |
+| `:`       | `%3A`       |
+| `#`       | `%23`       |
+| `,`       | `%2C`       |
 
 ## Examples
 
