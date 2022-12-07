@@ -5,10 +5,10 @@ A reference of all supported meta tags can be found [here](https://github.com/bo
 
 ## 1. Preliminary steps
 
-### Sufficiently high BPM
+### 1.1 Sufficiently high BPM
 The song should have a BPM high enough to allow for good note timings. In general, a BPM between 200 and 400 should be sufficient for the majority of songs. You can use either the USDX internal editor to (repeatedly, if necessary) double the BPM and all note timing via SHIFT+M. Alternatively, the UltraStar Manager offers a task to do exactly that, so it can be used to apply this to a collection of songs.
 
-### Let the first note start at beat 0
+### 1.2 Let the first note start at beat 0
 If this is not the case, you can use the USDX internal editor to automatically set it to zero (hit T in the editor, this also fixes line break timings). Alternatively, the UltraStar Manager offers a task to do exactly that.
 
 ## 2. Put the audio/video source in the song’s comments
