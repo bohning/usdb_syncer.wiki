@@ -1,4 +1,4 @@
-Ten steps for song creators in order to provide the perfect USDB Syncer experience. A reference of all supported meta tags can be found [here](https://github.com/bohning/usdb_syncer/wiki/Meta-Tags).
+Ten steps for song creators in order to provide the perfect USDB Syncer experience. A reference of all supported meta tags can be found [here](https://github.com/bohning/usdb_syncer/wiki/Meta-Tags). USDB Syncer supports the creation of a valid meta tag string for copy paste via Tools -> Create Meta Tags.
 
 # 1. Preliminary steps
 
