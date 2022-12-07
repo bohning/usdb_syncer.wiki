@@ -12,7 +12,7 @@ If this is not the case, you can use the USDX internal editor to automatically s
 ### Youtube: embed
 If you used a Youtube source, please use the embed-functionality (little YT button at the bottom) and insert the full YT URL (URLS in the youtu.be format do not seem to work, though). Ideally strip the URL of any additional info such as channel, starting time, etc, which are added at the end of the URL, concatenated with &.
 ### Other video/audio sites: URL
-For sites other than Youtube, simply comment the full URL. If you want, you can enclose it in <a href=your_url>your_url</a> so that it becomes hyperlinked.
+For sites other than Youtube, simply comment the full URL. If you want, you can use `<a href=url>url</a>` so that it becomes hyperlinked.
 ### If you can’t find a audio/video source for your song on Youtube or other sites, then please describe the version you used, e.g. name the album you extracted the audio file from, state the song’s duration in minutes:seconds, etc., so others at least have a chance to get it right.
 
 # 3. Insert your audio/video source in the song’s meta tags
@@ -22,7 +22,7 @@ Reuse the URL of the previous step and put it in the song’s meta tags. If your
 If your song is duet, please use `p1={Singer name}` and `p2={Singer name}` to identify the names of the duet singers. If unknown of if the song is a pseudo-duet, simply use `p1=P1` and `p2=P2`.
 
 # 5. Insert a song cover
-Please insert a cover URL for the song. A good place to look is [fanart.tv](fanart.tv), since they only host high quality, square cover images. If you can’t find a cover image there, try Google image search, select "Large" in search filter -> size and only if that fails, select medium or small. For images from fanart.tv, you only need to insert the filename without path, for other sources, use the URL without `http(s)://`. Should you encounter a URL that still uses http, then you need to add the meta-tag `co-protocol=http` (https:// is used by default). Colons (`:`) and commas (`,`) in the URL must be URL escaped.
+Please insert a cover URL for the song. A good place to look is [fanart.tv](https://fanart.tv/), since they only host high quality, square cover images. If you can’t find a cover image there, try Google image search, select "Large" in search filter -> size and only if that fails, select medium or small. For images from fanart.tv, you only need to insert the filename without path, for other sources, use the URL without `http(s)://`. Should you encounter a URL that still uses http, then you need to add the meta-tag `co-protocol=http` (https:// is used by default). Colons (`:`) and commas (`,`) in the URL must be URL escaped.
 
 # 6. Insert song cover in meta tags
 Reuse the URL of the previous step and put it in the song’s meta tags.
@@ -34,7 +34,7 @@ In case your cover artwork is not perfect, there are several possibilities to po
 Since the #PREVIEWSTART, #MEDLEYSTARTBEAT and #MEDLEYENDBAT tags get deleted by usdb, you can add this information to the meta tags via `preview={time in seconds}` and `medley={startbeat}-{endbeat}.
 
 # 9. Add song background in meta tags
-Either if the song has no video (e.g. album version) or for users with low-end PCs who have disabled video playback, it is nice to have a suitable background. Again, [fanart.tv](fanart.tv) is a great resource and should be prioritized, but pretty much any URL will do. Should you encounter a URL that still uses http, then you need to add the meta-tag `bg-protocol=http` (https:// is used by default).  Colons (`:`) and commas (`,`) in the URL must be URL escaped.
+Either if the song has no video (e.g. album version) or for users with low-end PCs who have disabled video playback, it is nice to have a suitable background. Again, [fanart.tv](https://fanart.tv/) is a great resource and should be prioritized, but pretty much any URL will do. Should you encounter a URL that still uses http, then you need to add the meta-tag `bg-protocol=http` (https:// is used by default).  Colons (`:`) and commas (`,`) in the URL must be URL escaped.
 
 # 10. Post-processing of background artwork
 Similar to cove post-processing, the background image can be enhanced by post-processing. Rotation should not be required (currently not implemented), but resizing and cropping is. It is recommended that the aspect ratio of the background image is 16:9.
