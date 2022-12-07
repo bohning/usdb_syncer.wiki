@@ -12,11 +12,11 @@ The song should have a BPM high enough to allow for good note timings. In genera
 If this is not the case, you can use the USDX internal editor to automatically set it to zero (hit T in the editor, this also fixes line break timings). Alternatively, the UltraStar Manager offers a task to do exactly that. This ensures that the #GAP value truly represents the gap between the beginning of the song and the start of the singing.
 
 ## 2. Put the audio/video source in the song’s comments
-### Youtube: embed
+### 2.1 Youtube: embed
 If you used a Youtube source, please use the embed-functionality (little YT button at the bottom) and insert the full YT URL (URLS in the youtu.be format do not seem to work, though). Ideally strip the URL of any additional info such as channel, starting time, etc, which are added at the end of the URL, concatenated with &.
-### Other video/audio sites: URL
+### 2.2 Other video/audio sites: URL
 For sites other than Youtube, simply comment the full URL. If you want, you can use `<a href=url>url</a>` so that it becomes hyperlinked.
-### If you can’t find a audio/video source for your song on Youtube or other sites, then please describe the version you used, e.g. name the album you extracted the audio file from, state the song’s duration in minutes:seconds, etc., so others at least have a chance to get it right.
+### 2.3 If you can’t find a audio/video source for your song on Youtube or other sites, then please describe the version you used, e.g. name the album you extracted the audio file from, state the song’s duration in minutes:seconds, etc., so others at least have a chance to get it right.
 
 ## 3. Insert your audio/video source in the song’s meta tags
 Reuse the URL of the previous step and put it in the song’s meta tags. If your source is audio only, then use `a=`, if it is the source for audio and video, use `v=`. If you used different sources for audio and video, use both `a=` and `v=` (and adjust #VIDEOGAP accordingly, if necessary). If your sources are Youtube-URLs, only use the 11 digit id. If it is from a different site, leave out `http(s)://`.
