@@ -18,7 +18,7 @@ then in WSL
 
 ``` bash
 apt update
-apt install -y python3 libegl1 python3-venv
+apt install -y python3 libegl1 python3-venv ffmpeg
 # clone project in wsl to avoid damaging symlinks
 git clone ...
 cd usdb_syncer
