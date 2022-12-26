@@ -5,6 +5,8 @@
 #TITLE:{SONGTITLE}
 ```
 
+__Note:__ Mind the apostrophe `’`
+
 Variables
 
 - `MOVIETITLE` ... title of the song's Disney movie in the language of the lyrics
