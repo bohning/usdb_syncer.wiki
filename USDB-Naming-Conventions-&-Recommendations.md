@@ -7,7 +7,7 @@
 
 __Note:__ Mind the apostrophe `’`
 
-Variables
+Variables:
 
 - `MOVIETITLE` ... title of the song's Disney movie in the language of the lyrics
 - `ARTIST` ... (optional) artist name in case there is a specific artist known
