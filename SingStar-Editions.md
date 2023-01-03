@@ -163,6 +163,8 @@
 # 🇮🇹 SingStar Vasco [IT]
 # 🇵🇱 SingStar Wakacyjna Impreza! [PL]
 
+***
+
 # SingStar [PS3]
 # Singstar Afrikaans Treffers [PS3]
 # SingStar Back to the ’80s [PS3]
