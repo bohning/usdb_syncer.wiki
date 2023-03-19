@@ -42,9 +42,8 @@ their allowed values.
 There are some conventions regarding the meta tags, mainly because of a limited
 line length (~255 characters) in USDB:
 
-1. The protocol name can be omitted. E.g. if the URL is `https://www.wikipedia.org`,
-   the tag value can be `www.wikipedia.org`. The implicitly assumed protocol is `https`. If the
-   URL should require a different one, then it needs to be stated.
+1. `https://` is the default protocol and can be omitted so save some characters. E.g. if the URL is `https://www.someurl.org/somefolder/somecoverimage.jpg`,
+   the tag value can be `co=www.someurl.org/somefolder/somecoverimage.jpg`.
 2. Links to videos from YouTube and images from <https://fanart.tv> only require an id.
    E.g. if the video URL is `https://www.youtube.com/watch?v=dQw4w9WgXcQ`,
    `v=dQw4w9WgXcQ` would be sufficient as a tag.
