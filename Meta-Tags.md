@@ -12,9 +12,7 @@ normally be stripped when uploading to USDB.
 
 Under _Tools_ > _Create Meta Tags_ there is a dialog to help with the writing of meta tags.
 It will guide you through all possible tag values as well as handle URL escaping and shortening.
-It will also show if the resulting `#VIDEO` tag is too long and would be truncated by USDB.
-If that's the case you will have to remove tags or switch to shorter URLs.
-Consider using images from [fanart.tv](https://www.fanart.tv) or a URL shortener like [tinyurl](https://tinyurl.com/app).
+It will also automatically shorten URLs if the resulting `#VIDEO` tag would be too long and would be truncated by USDB.
 
 ## Format
 
