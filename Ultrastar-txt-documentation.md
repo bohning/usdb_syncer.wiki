@@ -1,0 +1,1 @@
+See here: [Ultrastar txt documentation](https://github.com/rakuri255/Ultrastar_txt_documentation)
