@@ -25,25 +25,25 @@
 |-
 | Translations (UI) || &nbsp; || Croatian, French, Dutch, Polish, Lithuanian, Slovene, Czech, Finnish, Italian, Catalan, English, Portuguese, Slovak, Galician, Swedish, Turkish, Norwegian, German, Spanish, Russian || Croatian, French, Dutch, Polish, Slovene, Icelandic, Czech, Finnish, Italian, Cataln, Greek, English, Portuguese, Serbian, Slovak, Swedish, Norwegian, Chinese (simplified), Danish, German, Japanese, Spanish, Russian, Hungarian, Basque (Euskara) || ? || ? || ? || ? || ? || ?
 |-
-| Difficulty levels || &nbsp; || ? || ? || ? || easy, medium, difficult || ? || ? || ? || ?
+| Difficulty levels || &nbsp; || ? || ? || ? || easy, medium, difficult || ? || easy, medium, difficult || ? || ?
 |-
-| Theme support || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+| Theme support || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
 |-
-| Playlist support || &nbsp; || ? || ? || ? || yes || ? || yes || &nbsp; || 
+| Playlist support || &nbsp; || ? || ? || ? || yes || yes || yes || &nbsp; || 
 |-
-| Max. number of simultaneous singers || &nbsp; || ? || ? || ? || 6 || ? || ? || ? || 16
+| Max. number of simultaneous singers || &nbsp; || ? || ? || ? || 6 || ? || 6 || ? || 16
 |-
-| Challenge/Party mode || &nbsp; || ? || ? || yes || yes || ? || ? || ? || ?
+| Challenge/Party mode || &nbsp; || ? || ? || yes || yes || ? || yes || ? || ?
 |-
 | Sing modi (extensibility) || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
 |-
-| Medley support || &nbsp; || ? || ? || yes || yes || ? || ? || ? || ?
+| Medley support || &nbsp; || ? || ? || yes || yes || ? || yes || ? || ?
 |-
-| Duets support (P1/P2) || &nbsp; || ? || ? || yes || yes || ? || ? || ? || ?
+| Duets support (P1/P2) || &nbsp; || ? || ? || yes || yes || ? || yes || ? || ?
 |-
-| Freestyle notes support (F) || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+| Freestyle notes support (F) || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
 |-
-| Golden notes support (*) || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+| Golden notes support (*) || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
 |-
 | Rap notes support (R) || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
 |-
