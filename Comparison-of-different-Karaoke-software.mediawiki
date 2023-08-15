@@ -23,7 +23,7 @@
 |-
 | Status || &nbsp; || discontinued || discontinued || discontinued || low activity (last commit 2022-11-12) || low activity (last commit 2021-04-11) || low activity (last commit 2022-10-29) || low activity (last commit 2022-10-10) || high activity (last commit: 2022-11-03)
 |-
-| Translations (UI) || &nbsp; || Croatian, French, Dutch, Polish, Lithuanian, Slovene, Czech, Finnish, Italian, Catalan, English, Portuguese, Slovak, Galician, Swedish, Turkish, Norwegian, German, Spanish, Russian || Croatian, French, Dutch, Polish, Slovene, Icelandic, Czech, Finnish, Italian, Cataln, Greek, English, Portuguese, Serbian, Slovak, Swedish, Norwegian, Chinese (simplified), Danish, German, Japanese, Spanish, Russian, Hungarian, Basque (Euskara) || ? || ? || ? || ? || ? || ?
+| Translations (UI) || &nbsp; || Croatian, French, Dutch, Polish, Lithuanian, Slovene, Czech, Finnish, Italian, Catalan, English, Portuguese, Slovak, Galician, Swedish, Turkish, Norwegian, German, Spanish, Russian || Croatian, French, Dutch, Polish, Slovene, Icelandic, Czech, Finnish, Italian, Cataln, Greek, English, Portuguese, Serbian, Slovak, Swedish, Norwegian, Chinese (simplified), Danish, German, Japanese, Spanish, Russian, Hungarian, Basque (Euskara) || ? || ? || ? || Czech, Dutch, English, French, German, Hungarian, Italian, Portuguese, Spanish, Swedish, Turkish || ? || ?
 |-
 | Difficulty levels || &nbsp; || ? || ? || ? || easy, medium, difficult || ? || easy, medium, difficult || ? || ?
 |-
@@ -51,11 +51,11 @@
 |-
 | MIDI import || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
 |-
-| Jukebox mode || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+| Jukebox mode || &nbsp; || ? || ? || ? || yes || ? || no || ? || ?
 |-
 | Highscores || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
 |-
-| Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
+| Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || yes (gamepad, Wii-Mote) || ? || ?
 |-
 | Song formats || &nbsp; || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt, SingStar XML, Frets on Fire, StepMania || UltraStar txt
 |-
