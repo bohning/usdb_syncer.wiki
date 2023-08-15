@@ -57,6 +57,8 @@
 |-
 | Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || yes (gamepad, Wii-Mote) || ? || ?
 |-
+| Smartphone support || &nbsp; || ? || ? || ? || ? || ? || yes (webbroswer app) || ? || ?
+|-
 | Song formats || &nbsp; || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt, SingStar XML, Frets on Fire, StepMania || UltraStar txt
 |-
 | Supported text file encodings || &nbsp; || '''CP1252''' || '''CP1252'''<br />(UTF8 only ASCII) || '''CP1252'''<br />(UTF8 only ASCII) || CP1252<br />'''UTF8'''<br />UTF8-BOM || CP1252<br />'''UTF8'''<br />UTF8-BOM || CP1252<br />'''UTF8-BOM'''<br />UTF16-BE-BOM<br />UTF16-LE-BOM || CP1252<br />'''UTF8'''<br />UTF8-BOM || '''UTF8'''<br />UTF8-BOM<br />UTF16-BE-BOM<br />UTF16-LE-BOM
@@ -65,9 +67,9 @@
 |-
 | &nbsp; || IETF Opus (.opus) || ? || ? || no || Opus? || ? || yes || yes || ?
 |-
-| &nbsp; || MPEG MP4 (.m4a) || ? || ? || no || MPEG-4 Part 3, AAC, MP3, MP2, MP1? || ? || ? || yes || ?
+| &nbsp; || MPEG MP4 (.m4a) || ? || ? || no || MPEG-4 Part 3, AAC, MP3, MP2, MP1? || ? || yes || yes || ?
 |-
-| &nbsp; || Google WebM (.webm) || ? || ? || no || Vorbis, Opus? || ? || ? || ? || ?
+| &nbsp; || Google WebM (.webm) || ? || ? || no || Vorbis, Opus? || ? || yes || ? || ?
 |-
 | &nbsp; || Matroska Audio (.mka) || ? || ? || ? || ? || ? || ? || ? || ?
 |-
@@ -77,19 +79,19 @@
 |-
 | &nbsp; || MPEG-1/MPEG-2 (.mpg, .mpeg, .ps) || ? || ? || ? || ? || ? || ? || ? || ?
 |-
-| &nbsp; || Microsoft Audio Video Interleave (.avi) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || Microsoft Audio Video Interleave (.avi) || ? || ? || ? || ? || ? || yes || ? || ?
 |-
-| &nbsp; || DivX Media Format (.divx) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || DivX Media Format (.divx) || ? || ? || ? || ? || ? || yes || ? || ?
 |-
 | &nbsp; || Google WebM (.webm) || ? || ? || ? || VP8, VP9, AV1 || ? || ? || ? || ?
 |-
 | &nbsp; || Xiph.org Ogg (.ogv) || ? || ? || ? || ? || ? || ? || ? || ?
 |-
-| &nbsp; || Adobe Flash Video (.flv) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || Adobe Flash Video (.flv) || ? || ? || ? || ? || ? || yes || ? || ?
 |-
 | &nbsp; || Apple Quicktime (.mov, .qt) || ? || ? || ? || ? || ? || ? || ? || ?
 |-
-| &nbsp; || Matroska (.mkv) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || Matroska (.mkv) || ? || ? || ? || ? || ? || yes || ? || ?
 |-
 | &nbsp; || DVD Forum Video Object (.vob) || ? || ? || ? || ? || ? || ? || ? || ?
 |-
@@ -101,7 +103,7 @@
 |-
 | Supported cover/background filetypes || JPEG (.jpg) || yes || yes || yes || yes || yes || yes || yes || yes
 |-
-| &nbsp; || Portable Network Graphics (.png) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || Portable Network Graphics (.png) || ? || ? || ? || ? || ? || yes || ? || ?
 |-
 | &nbsp; || others || ? || ? || ? || ? || ? || ? || ? || ?
 |}
