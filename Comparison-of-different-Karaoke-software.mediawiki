@@ -5,13 +5,13 @@
 |-
 | License || &nbsp; || ? || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || [https://sourceforge.net/p/ultrastardx/svn/HEAD/tree/trunk/COPYING.txt GNU GPL v2.0] || [https://github.com/UltraStar-Deluxe/USDX/blob/master/LICENSE GNU GPL v2.0] || [https://github.com/ultrastares/ultrastar-worldparty/blob/master/LICENSE GNU GPL v3.0] || [https://github.com/Vocaluxe/Vocaluxe/blob/develop/LICENSE.txt GNU GPL v3.0] || [https://github.com/performous/performous/blob/master/LICENSE.md GNU GPL v2 or later] || [https://github.com/UltraStar-Deluxe/Play/blob/master/LICENSE MIT]
 |-
-| Initiator, main developer(s) || &nbsp; || Patrik Cebula ("Corvus5") || Jay Binks ("jaybinks"), Dirk Dunger ("blindy"), Alexander Eckart ("brunzel"), "eddie-0815", Mike Gränz ("mog"), Tobias Gunkel ("tobigun"), "mota", Alexander S. ("s_alexander"), Karl-Michael Schindler ("mischi"), Philipp Steinhardt ("whiteshark"), Stefan Ludowicy ("basisbit") || Alexander Eckart ("brunzel") || ? || ? || Alexander Eckart ("brunzel") || ? || Stefan Ludowicy ("basisbit"), "achimmihca"
+| Initiator, main developer(s) || &nbsp; || Patrik Cebula ("Corvus5") || Jay Binks ("jaybinks"), Dirk Dunger ("blindy"), Alexander Eckart ("brunzel"), "eddie-0815", Mike Gränz ("mog"), Tobias Gunkel ("tobigun"), "mota", Alexander S. ("s_alexander"), Karl-Michael Schindler ("mischi"), Philipp Steinhardt ("whiteshark"), Stefan Ludowicy ("basisbit") || Alexander Eckart ("brunzel") || ? || ? || Alexander Eckart ("brunzel") || [https://github.com/Baklap4 Asgard Sings!]<br/>[https://github.com/Lord-Kamina Lord-Kamina]<br/>[https://github.com/OznOg OzNog]<br/>[https://github.com/twollgam twollgam]<br/>[https://github.com/ooshlablu ooshlablu]<br/>[https://github.com/HetorusNL HetorusNL] || Stefan Ludowicy ("basisbit"), "achimmihca"
 |-
-| Development timeframe || &nbsp; || 2005-2013 || ? || ?-2013 || ? || ?-today || 2012-today || 2009-today || 2020-today
+| Development timeframe || &nbsp; || 2005-2013 || ? || ?-2013 || ? || ?-today || 2012-today || 2006-today || 2020-today
 |-
 | Website || &nbsp; || [http://web.archive.org/web/20130101185909/http://www.ultrastargame.com/ ultrastargame.com] (via archive.org) || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://ultrastar-es.org/ ultrastar-es.org] || [https://vocaluxe.org vocaluxe.org] || [https://performous.org performous.org] || [https://ultrastar-play.com ultrastar-play.com]
 |-
-| Community & Contact || &nbsp; || ? || ? || ? || [https://gitter.im/UltraStar-Deluxe/USDX Gitter Chat] || ? || [https://github.com/Vocaluxe/Vocaluxe/discussions Github Discussions] || ? || Discord
+| Community & Contact || &nbsp; || ? || ? || ? || [https://gitter.im/UltraStar-Deluxe/USDX Gitter Chat] || ? || [https://github.com/Vocaluxe/Vocaluxe/discussions Github Discussions] || [https://discord.gg/NS3m3ad Discord] || Discord
 |-
 | Code repository || &nbsp; || [https://sourceforge.net/projects/ultrastar Sourceforge] || [https://sourceforge.net/projects/ultrastardx Sourceforge] / [https://github.com/UltraStar-Deluxe/USDX Github] || [https://sourceforge.net/projects/ultrastardx Sourceforge] / [https://github.com/UltraStar-Deluxe/USDX Github] || [https://sourceforge.net/projects/ultrastardx/ Sourceforge] / [https://github.com/UltraStar-Deluxe/USDX Github] || [https://github.com/ultrastares/ultrastar-worldparty Github] || [https://github.com/Vocaluxe/Vocaluxe Github] || [https://github.com/performous/performous Github] || [https://github.com/UltraStar-Deluxe/Play Github]
 |-
@@ -23,89 +23,89 @@
 |-
 | Supported OS || &nbsp; || Windows<br />Android || Windows || Windows || Windows<br />OSX<br />Linux || Windows<br /><br />Linux || Windows<br /><br />Linux (no official support) || Windows XP+<br />OSX 10.6+<br />Linux (Ubuntu, Debian, ArchLinux) || Windows<br />OSX<br />Linux<br />Android, iOS, ...
 |-
-| Status || &nbsp; || discontinued || discontinued || discontinued || low activity (last commit 2022-11-12) || low activity (last commit 2021-04-11) || low activity (last commit 2022-10-29) || low activity (last commit 2022-10-10) || high activity (last commit: 2022-11-03)
+| Status || &nbsp; || discontinued || discontinued || discontinued || low activity (last commit 2022-11-12) || low activity (last commit 2021-04-11) || low activity (last commit 2022-10-29) || high activity (last commit 2023-08-08) || high activity (last commit: 2022-11-03)
 |-
-| Translations (UI) || &nbsp; || Croatian, French, Dutch, Polish, Lithuanian, Slovene, Czech, Finnish, Italian, Catalan, English, Portuguese, Slovak, Galician, Swedish, Turkish, Norwegian, German, Spanish, Russian || Croatian, French, Dutch, Polish, Slovene, Icelandic, Czech, Finnish, Italian, Cataln, Greek, English, Portuguese, Serbian, Slovak, Swedish, Norwegian, Chinese (simplified), Danish, German, Japanese, Spanish, Russian, Hungarian, Basque (Euskara) || ? || ? || ? || Czech, Dutch, English, French, German, Hungarian, Italian, Portuguese, Spanish, Swedish, Turkish || ? || ?
+| Translations (UI) || &nbsp; || Croatian, French, Dutch, Polish, Lithuanian, Slovene, Czech, Finnish, Italian, Catalan, English, Portuguese, Slovak, Galician, Swedish, Turkish, Norwegian, German, Spanish, Russian || Croatian, French, Dutch, Polish, Slovene, Icelandic, Czech, Finnish, Italian, Cataln, Greek, English, Portuguese, Serbian, Slovak, Swedish, Norwegian, Chinese (simplified), Danish, German, Japanese, Spanish, Russian, Hungarian, Basque (Euskara) || ? || ? || ? || Czech, Dutch, English, French, German, Hungarian, Italian, Portuguese, Spanish, Swedish, Turkish || Asturian (24%)<br/>Danish (9%)<br/>German (100%)<br/>Spanish (91%)<br/>Persian (55%)<br/>Finnish (57%)<br/>French (91%)<br/>Hungarian (53%)<br/>Italian (87%)<br/>Japanese (36%)<br/>Dutch (100%)<br/>Polish (58%)<br/>Portuguese (37%)<br/>Slovak (100%)<br/>Swedish (35%)<br/>Chinese (35%)<br/><br/>still looking for translators || ?
 |-
-| Difficulty levels || &nbsp; || ? || ? || ? || easy, medium, difficult || ? || easy, medium, difficult || ? || ?
+| Difficulty levels || &nbsp; || ? || ? || ? || easy, medium, difficult || ? || easy, medium, difficult || easy, medium, difficult || ?
 |-
-| Theme support || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
+| Theme support || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
 |-
-| Playlist support || &nbsp; || ? || ? || ? || yes || yes || yes || &nbsp; || 
+| Playlist support || &nbsp; || ? || ? || ? || yes || yes || yes || yes || ||
 |-
-| Max. number of simultaneous singers || &nbsp; || ? || ? || ? || 6 || ? || 6 || ? || 16
+| Max. number of simultaneous singers || &nbsp; || ? || ? || ? || 6 || ? || 6 || 8 || 16
 |-
-| Challenge/Party mode || &nbsp; || ? || ? || yes || yes || ? || yes || ? || ?
+| Challenge/Party mode || &nbsp; || ? || ? || yes || yes || ? || yes || no || ?
 |-
 | Sing modi (extensibility) || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
 |-
 | Medley support || &nbsp; || ? || ? || yes || yes || ? || yes || ? || ?
 |-
-| Duets support (P1/P2) || &nbsp; || ? || ? || yes || yes || ? || yes || ? || ?
+| Duets support (P1/P2) || &nbsp; || ? || ? || yes || yes || ? || yes || yes || ?
 |-
-| Freestyle notes support (F) || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
+| Freestyle notes support (F) || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
 |-
-| Golden notes support (*) || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
+| Golden notes support (*) || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
 |-
-| Rap notes support (R) || &nbsp; || ? || ? || ? || yes || ? || yes || ? || ?
+| Rap notes support (R) || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
 |-
-| Song editor || &nbsp; || ? || ? || ? || yes || ? || no || via Composer || yes
+| Song editor || &nbsp; || ? || ? || ? || yes || ? || no || yes (Composer) || yes
 |-
-| MIDI import || &nbsp; || ? || ? || ? || yes || ? || ? || ? || ?
+| MIDI import || &nbsp; || ? || ? || ? || yes || ? || ? || yes || ?
 |-
-| Jukebox mode || &nbsp; || ? || ? || ? || yes || ? || no || ? || ?
+| Jukebox mode || &nbsp; || ? || ? || ? || yes || ? || no || yes || ?
 |-
-| Highscores || &nbsp; || ? || ? || ? || ? || ? || ? || ? || ?
+| Highscores || &nbsp; || ? || ? || ? || ? || ? || ? || yes || ?
 |-
-| Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || yes (gamepad, Wii-Mote) || ? || ?
+| Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || yes (gamepad, Wii-Mote) || [https://github.com/performous/performous/blob/master/data/config/controllers.xml yes] || ?
 |-
-| Smartphone support || &nbsp; || ? || ? || ? || ? || ? || yes (webbroswer app) || ? || ?
+| Smartphone support || &nbsp; || ? || ? || ? || ? || ? || yes (webbroswer app) || yes (playlist can be managed through webbrowser) || ?
 |-
-| Song formats || &nbsp; || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt, SingStar XML, Frets on Fire, StepMania || UltraStar txt
+| Song formats || &nbsp; || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt || UltraStar txt, SingStar XML, Frets on Fire, StepMania, LRC (convert through Composer) || UltraStar txt
 |-
 | Supported text file encodings || &nbsp; || '''CP1252''' || '''CP1252'''<br />(UTF8 only ASCII) || '''CP1252'''<br />(UTF8 only ASCII) || CP1252<br />'''UTF8'''<br />UTF8-BOM || CP1252<br />'''UTF8'''<br />UTF8-BOM || CP1252<br />'''UTF8-BOM'''<br />UTF16-BE-BOM<br />UTF16-LE-BOM || CP1252<br />'''UTF8'''<br />UTF8-BOM || '''UTF8'''<br />UTF8-BOM<br />UTF16-BE-BOM<br />UTF16-LE-BOM
 |-
-| Supported audio containers/formats (file suffix) || &nbsp; || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav
+| Supported audio containers/formats (file suffix) || &nbsp; || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3 (CBR)<br />.ogg<br />.wav || .mp3<br />.m4a<br />.ogg<br />.opus<br />.aac || .mp3 (CBR)<br />.ogg<br />.wav
 |-
 | &nbsp; || IETF Opus (.opus) || ? || ? || no || Opus? || ? || yes || yes || ?
 |-
 | &nbsp; || MPEG MP4 (.m4a) || ? || ? || no || MPEG-4 Part 3, AAC, MP3, MP2, MP1? || ? || yes || yes || ?
 |-
-| &nbsp; || Google WebM (.webm) || ? || ? || no || Vorbis, Opus? || ? || yes || ? || ?
+| &nbsp; || Google WebM (.webm) || ? || ? || no || Vorbis, Opus? || ? || yes || yes || ?
 |-
 | &nbsp; || Matroska Audio (.mka) || ? || ? || ? || ? || ? || ? || ? || ?
 |-
 | &nbsp; || others || ? || ? || ? || audio track from video file || ? || ? || ? || ?
 |-
-| Supported video containers/formats (file suffix) || MPEG MP4 (.mp4, .m4v) || ? || ? || ? || H.265, H.264, MPEG-4 Part 2, MPEG-2/1 Video? || ? || ? || ? || ?
+| Supported video containers/formats (file suffix) || MPEG MP4 (.mp4, .m4v) || ? || ? || ? || H.265, H.264, MPEG-4 Part 2, MPEG-2/1 Video? || ? || ? || .avi<br/>.mpg<br/>.mpeg<br/>.flv<br/>.mov<br/>.mp4<br/>.mkv<br/>.m4v<br/>.webm || ?
 |-
-| &nbsp; || MPEG-1/MPEG-2 (.mpg, .mpeg, .ps) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || MPEG-1/MPEG-2 (.mpg, .mpeg, .ps) || ? || ? || ? || ? || ? || ? || yes || ?
 |-
-| &nbsp; || Microsoft Audio Video Interleave (.avi) || ? || ? || ? || ? || ? || yes || ? || ?
+| &nbsp; || Microsoft Audio Video Interleave (.avi) || ? || ? || ? || ? || ? || yes || yes || ?
 |-
-| &nbsp; || DivX Media Format (.divx) || ? || ? || ? || ? || ? || yes || ? || ?
+| &nbsp; || DivX Media Format (.divx) || ? || ? || ? || ? || ? || yes || no || ?
 |-
-| &nbsp; || Google WebM (.webm) || ? || ? || ? || VP8, VP9, AV1 || ? || ? || ? || ?
+| &nbsp; || Google WebM (.webm) || ? || ? || ? || VP8, VP9, AV1 || ? || ? || yes || ?
 |-
-| &nbsp; || Xiph.org Ogg (.ogv) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || Xiph.org Ogg (.ogv) || ? || ? || ? || ? || ? || ? || yes || ?
 |-
-| &nbsp; || Adobe Flash Video (.flv) || ? || ? || ? || ? || ? || yes || ? || ?
+| &nbsp; || Adobe Flash Video (.flv) || ? || ? || ? || ? || ? || yes || yes || ?
 |-
-| &nbsp; || Apple Quicktime (.mov, .qt) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || Apple Quicktime (.mov, .qt) || ? || ? || ? || ? || ? || ? || yes || ?
 |-
-| &nbsp; || Matroska (.mkv) || ? || ? || ? || ? || ? || yes || ? || ?
+| &nbsp; || Matroska (.mkv) || ? || ? || ? || ? || ? || yes || yes || ?
 |-
-| &nbsp; || DVD Forum Video Object (.vob) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || DVD Forum Video Object (.vob) || ? || ? || ? || ? || ? || ? || no || ?
 |-
-| &nbsp; || DVD Forum Enhanced VOB (.evo) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || DVD Forum Enhanced VOB (.evo) || ? || ? || ? || ? || ? || ? || no || ?
 |-
-| &nbsp; || BDAV MPEG-2 (.m2ts, .mts) || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || BDAV MPEG-2 (.m2ts, .mts) || ? || ? || ? || ? || ? || ? || no || ?
 |-
-| &nbsp; || others || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || others || ? || ? || ? || ? || ? || ? || N/A || ?
 |-
 | Supported cover/background filetypes || JPEG (.jpg) || yes || yes || yes || yes || yes || yes || yes || yes
 |-
-| &nbsp; || Portable Network Graphics (.png) || ? || ? || ? || ? || ? || yes || ? || ?
+| &nbsp; || Portable Network Graphics (.png) || ? || ? || ? || ? || ? || yes || yes || ?
 |-
-| &nbsp; || others || ? || ? || ? || ? || ? || ? || ? || ?
+| &nbsp; || others || ? || ? || ? || ? || ? || ? || .jpeg<br />.svg || ?
 |}
