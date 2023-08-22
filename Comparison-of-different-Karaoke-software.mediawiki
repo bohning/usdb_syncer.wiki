@@ -11,7 +11,7 @@
 |-
 | Website || &nbsp; || [http://web.archive.org/web/20130101185909/http://www.ultrastargame.com/ ultrastargame.com] (via archive.org) || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://ultrastar-es.org/ ultrastar-es.org] || [https://vocaluxe.org vocaluxe.org] || [https://performous.org performous.org] || [https://ultrastar-play.com ultrastar-play.com]
 |-
-| Community & Contact || &nbsp; || ? || ? || ? || [https://gitter.im/UltraStar-Deluxe/USDX Gitter Chat] || ? || [https://github.com/Vocaluxe/Vocaluxe/discussions Github Discussions] || [https://discord.gg/NS3m3ad Discord] || Discord
+| Community & Contact || &nbsp; || No || No || No || [https://gitter.im/UltraStar-Deluxe/USDX Gitter Chat] || [https://ultrastar-es.org/foro/ Forum] || [https://github.com/Vocaluxe/Vocaluxe/discussions Github Discussions] || [https://discord.gg/NS3m3ad Discord] || [https://discord.gg/PAUJFKCGbb] Discord
 |-
 | Code repository || &nbsp; || [https://sourceforge.net/projects/ultrastar Sourceforge] || [https://sourceforge.net/projects/ultrastardx Sourceforge] / [https://github.com/UltraStar-Deluxe/USDX Github] || [https://sourceforge.net/projects/ultrastardx Sourceforge] / [https://github.com/UltraStar-Deluxe/USDX Github] || [https://sourceforge.net/projects/ultrastardx/ Sourceforge] / [https://github.com/UltraStar-Deluxe/USDX Github] || [https://github.com/ultrastares/ultrastar-worldparty Github] || [https://github.com/Vocaluxe/Vocaluxe Github] || [https://github.com/performous/performous Github] || [https://github.com/UltraStar-Deluxe/Play Github]
 |-
@@ -31,7 +31,7 @@
 |-
 | Theme support || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
 |-
-| Playlist support || &nbsp; || ? || ? || ? || yes || yes || yes || yes || ||
+| Playlist support || &nbsp; || no || yes || ? || yes (.upl) || yes (.upl) || yes (.xml) || yes || yes (.upl) ||
 |-
 | Max. number of simultaneous singers || &nbsp; || ? || ? || ? || 6 || ? || 6 || 8 || 16
 |-
@@ -56,6 +56,12 @@
 | Jukebox mode || &nbsp; || ? || ? || ? || yes || ? || no || yes || ?
 |-
 | Highscores || &nbsp; || ? || ? || ? || ? || ? || ? || yes || ?
+|-
+| Online Highscores (Server) || &nbsp; || no || no || no || no || yes || no || no || no
+|-
+| Player Profiles || &nbsp; || no || no || no || yes || yes || yes || ? || yes
+|-
+| Song Menu Styles || &nbsp; || ? || Wheel || ? || Wheel, Grid, ? || Wheel, Grid, ? || Grid, List || Cover Flow || Wheel
 |-
 | Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || yes (gamepad, Wii-Mote) || [https://github.com/performous/performous/blob/master/data/config/controllers.xml yes] || ?
 |-
