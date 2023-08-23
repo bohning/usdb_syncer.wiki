@@ -47,7 +47,7 @@
 |-
 | Golden notes support (*) || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
 |-
-| Rap notes support (R) || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
+| Rap notes support (R) || &nbsp; || ? || ? || ? || yes || ? || as Freestyle || yes || ?
 |-
 | Song editor || &nbsp; || ? || ? || ? || yes || ? || no || yes (Composer) || yes
 |-
