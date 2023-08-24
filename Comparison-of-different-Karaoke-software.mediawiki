@@ -19,7 +19,7 @@
 |-
 | Programming language || &nbsp; || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || Object Pascal/Delphi || C# || C++ || Unity/C#
 |-
-| Code language || &nbsp; || Polish || Polish || Polish || English || English || English || English || English
+| Code language || &nbsp; || Polish || Polish || Polish / English || English || English || English || English || English
 |-
 | Supported OS || &nbsp; || Windows<br />Android || Windows || Windows || Windows<br />OSX<br />Linux || Windows<br /><br />Linux || Windows<br /><br />Linux (no official support) || Windows XP+<br />OSX 10.6+<br />Linux (Ubuntu, Debian, ArchLinux) || Windows<br />OSX<br />Linux<br />Android, iOS, ...
 |-
