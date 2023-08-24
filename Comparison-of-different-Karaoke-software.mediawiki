@@ -29,7 +29,7 @@
 |-
 | Difficulty levels || &nbsp; || ? || ? || ? || easy, medium, difficult || ? || easy, medium, difficult || easy, medium, difficult || ?
 |-
-| Theme support || &nbsp; || ? || ? || ? || yes || ? || yes || yes || ?
+| Theme support || &nbsp; || ? || ? || yes || yes || ? || yes || yes || ?
 |-
 | Playlist support || &nbsp; || no || yes || ? || yes (.upl) || yes (.upl) || yes (.xml) || yes || yes (.upl) ||
 |-
@@ -49,21 +49,21 @@
 |-
 | Rap notes support (R) || &nbsp; || ? || ? || ? || yes || ? || as Freestyle || yes || ?
 |-
-| Song editor || &nbsp; || ? || ? || ? || yes || ? || no || yes (Composer) || yes
+| Song editor || &nbsp; || ? || ? || yes || yes || ? || no || yes (Composer) || yes
 |-
 | MIDI import || &nbsp; || ? || ? || ? || yes || ? || ? || yes || ?
 |-
 | Jukebox mode || &nbsp; || ? || ? || ? || yes || ? || no || yes || ?
 |-
-| Highscores || &nbsp; || ? || ? || ? || ? || ? || ? || yes || ?
+| Highscores || &nbsp; || ? || ? || yes || ? || ? || ? || yes || ?
 |-
 | Online Highscores (Server) || &nbsp; || no || no || no || no || yes || no || no || no
 |-
 | Player Profiles || &nbsp; || no || no || no || yes || yes || yes || ? || yes
 |-
-| Song Menu Styles || &nbsp; || ? || Wheel || ? || Wheel, Grid, ? || Wheel, Grid, ? || Grid, List || Cover Flow || Wheel
+| Song Menu Styles || &nbsp; || ? || Wheel || Wheel || Wheel, Grid, ? || Wheel, Grid, ? || Grid, List || Cover Flow || Wheel
 |-
-| Gamecontroller support || &nbsp; || ? || ? || ? || ? || ? || yes (gamepad, Wii-Mote) || [https://github.com/performous/performous/blob/master/data/config/controllers.xml yes] || ?
+| Gamecontroller support || &nbsp; || ? || ? || no || ? || ? || yes (gamepad, Wii-Mote) || [https://github.com/performous/performous/blob/master/data/config/controllers.xml yes] || ?
 |-
 | Smartphone support || &nbsp; || ? || ? || ? || ? || ? || yes (webbroswer app) || yes (playlist can be managed through webbrowser) || ?
 |-
