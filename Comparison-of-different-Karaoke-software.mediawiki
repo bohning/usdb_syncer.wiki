@@ -7,7 +7,7 @@
 |-
 | Initiator, main developer(s) || &nbsp; || Patrik Cebula ("Corvus5") || Jay Binks ("jaybinks"), Dirk Dunger ("blindy"), Alexander Eckart ("brunzel"), "eddie-0815", Mike Gränz ("mog"), Tobias Gunkel ("tobigun"), "mota", Alexander S. ("s_alexander"), Karl-Michael Schindler ("mischi"), Philipp Steinhardt ("whiteshark"), Stefan Ludowicy ("basisbit") || Alexander Eckart ("brunzel") || ? || ? || Alexander Eckart ("brunzel") || [https://github.com/Baklap4 Asgard Sings!]<br/>[https://github.com/Lord-Kamina Lord-Kamina]<br/>[https://github.com/OznOg OzNog]<br/>[https://github.com/twollgam twollgam]<br/>[https://github.com/ooshlablu ooshlablu]<br/>[https://github.com/HetorusNL HetorusNL] || Stefan Ludowicy ("basisbit"), "achimmihca"
 |-
-| Development timeframe || &nbsp; || 2005-2013 || ? || 2009-2013 || ? || ?-today || 2012-today || 2006-today || 2020-today
+| Development timeframe || &nbsp; || 2005-2013 || ? || 2009-2011 || ? || ?-today || 2012-today || 2006-today || 2020-today
 |-
 | Website || &nbsp; || [http://web.archive.org/web/20130101185909/http://www.ultrastargame.com/ ultrastargame.com] (via archive.org) || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://usdx.eu/ usdx.eu] || [https://ultrastar-es.org/ ultrastar-es.org] || [https://vocaluxe.org vocaluxe.org] || [https://performous.org performous.org] || [https://ultrastar-play.com ultrastar-play.com]
 |-
