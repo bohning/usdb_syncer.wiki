@@ -43,7 +43,7 @@ line length (~255 characters) in USDB:
 
 1. `https://` is the default protocol and can be omitted so save some characters. E.g. if the URL is `https://www.someurl.org/somefolder/somecoverimage.jpg`,
    the tag value can be `co=www.someurl.org/somefolder/somecoverimage.jpg`.
-2. Links to videos from YouTube and images from <https://fanart.tv> only require an id.
+2. Links to videos from YouTube or Vimeo and images from <https://fanart.tv> only require an id.
    E.g. if the video URL is `https://www.youtube.com/watch?v=dQw4w9WgXcQ`,
    `v=dQw4w9WgXcQ` is sufficient (and recommended) as a tag.
 3. Special characters in URLs must be escaped according to the table below.
