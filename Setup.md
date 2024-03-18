@@ -2,6 +2,55 @@
 
 # Linux
 
+## Ubuntu 22.04.4 LTS
+This version of Ubuntu requires python3.11 to be installed, and some other dependencies. One way to install python3.11 is to use the deadsnakes repo
+``` bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+```
+then install python3.11
+``` bash
+sudo apt-get install python3.11
+sudo apt-get install python3.11-venv
+sudo apt-get install python3.11-dev
+```
+then pip
+``` bash
+sudo apt install python3-pip
+```
+and then pipenv
+``` bash
+pip install --user pipenv
+```
+which will warn you you'll need to update the PATH, so do that
+``` bash
+echo 'export PATH="${HOME}/.local/bin:$PATH"' >> ~/.bashrc
+```
+Here are the other dependencies needed, plus setup
+``` bash
+sudo apt-get install libdbus-1-dev
+pkg-config --cflags --libs dbus-1
+sudo apt-get install libglib2.0
+sudo apt-get install ffmpeg
+```
+Now clone this project, and change to the usdb_syncer directory that was created
+
+Time to sync up
+``` bash
+pipenv sync --dev
+```
+then start the shell
+``` bash
+pipenv shell
+```
+to start the syncer, use
+``` bash
+usdb_syncer
+```
+and when you are done, simply exit the shell with
+``` bash
+exit
+```
+
 # Windows
 
 ## using WSL
