@@ -32,11 +32,11 @@ pkg-config --cflags --libs dbus-1
 sudo apt-get install libglib2.0
 sudo apt-get install ffmpeg
 ```
-Now clone this project, and change to the usdb_syncer directory that was created. The assumption here is that you already have git installed
+Now clone this project. The assumption here is that you already have git installed
 ``` bash
 git clone https://github.com/bohning/usdb_syncer.git
 ```
-Time to sync up
+and change into the usdb_syncer directory that was created, and sync up
 ``` bash
 pipenv sync --dev
 ```
