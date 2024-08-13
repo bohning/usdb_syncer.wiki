@@ -1,127 +1,36 @@
-# macOS
+# I am a developer and I just need to know how to run the syncer
+`poetry run usdb_syncer`. Use `tox` to test.
 
-# Linux
+# For everybody else:
 
-## Ubuntu 22.04.4 LTS
-This version of Ubuntu requires python3.11 to be installed, and some other dependencies. One way to install python3.11 is to use the deadsnakes repo
-``` bash
-sudo add-apt-repository ppa:deadsnakes/ppa
-```
-then install python3.11
-``` bash
-sudo apt-get install python3.11
-sudo apt-get install python3.11-venv
-sudo apt-get install python3.11-dev
-```
-then pip
-``` bash
-sudo apt install python3-pip
-```
-and then pipenv
-``` bash
-pip install --user pipenv
-```
-which will warn you you'll need to update the PATH, so do that
-``` bash
-echo 'export PATH="${HOME}/.local/bin:$PATH"' >> ~/.bashrc
-```
-Here are the other dependencies needed, plus setup
-``` bash
-sudo apt-get install libdbus-1-dev
-pkg-config --cflags --libs dbus-1
-sudo apt-get install libglib2.0
-sudo apt-get install ffmpeg
-```
-Now clone this project. The assumption here is that you already have git installed
-``` bash
-git clone https://github.com/bohning/usdb_syncer.git
-```
-and change into the usdb_syncer directory that was created, and sync up
-``` bash
-pipenv sync --dev
-```
-then start the shell
-``` bash
-pipenv shell
-```
-to start the syncer, use
-``` bash
-usdb_syncer
-```
-and when you are done, simply exit the shell with
-``` bash
-exit
-```
+## Installing python
+If you already have python installed and do not want to change anything, just ensure it is up-to-date. You can skip the rest of this step.
 
-# Windows
+The simplest way of managing python is [pyenv](https://github.com/pyenv/pyenv). If you are on Linux/Unix/MacOS, install it from there. If you are on windows, use [pyenv-win](https://github.com/pyenv-win/pyenv-win), a windows port of the aforementioned pyenv. 
 
-## using WSL
+Once pyenv is installed, use `pyenv install 3.12` to install python 3.12. Run `pyenv global 3.12` to ensure that python 3.12 is set as your standard.
 
-[Latest WSL 2 updates support GUIs started from WSL](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps). Make sure to to use WSL 2 and update to latest version. On Windows run
+## Installing other tools
 
-``` cmd
-wsl --update
-:: restart wsl
-wsl --shutdown
-```
+### Poetry
+[Install poetry](https://python-poetry.org/docs/#installation) if you haven't already. Poetry is used to manage the dependancies of the syncer.
 
-then in WSL
+### Git
+[Install git](https://git-scm.com/downloads) if you haven't already. Git is used to synchronise work on different computers and provides a history of all changes.
 
-``` bash
-apt update
-apt install -y python3 libegl1 python3-venv ffmpeg
-# clone project in wsl to avoid damaging symlinks
-git clone ...
-cd usdb_syncer
+## Setting up usdb_syncer
 
-# Configure Git to ensure line endings in files you checkout are correct for Windows.
-# For compatibility, line endings are converted to Unix style when you commit files.
-git config --global core.autocrlf true
+### Downloading and running
+1. Clone the git repository to your machine: `git clone https://github.com/bohning/usdb_syncer.git`.
+2. Enter the local git repository: `cd usdb_syncer`
+3. Install dependencies with `poetry install`
+4. Run usdb_syncer with `poetry run usdb_syncer`
 
-# create virtual environment
-python3 -m venv venv
+### Testing
+Use `tox` in the project folder to test your changes.
 
-# enter virtual environment (from here in venv)
-source venv/bin/activate
+### Making changes to the UI.
+Run the qt/pyside designer with `poetry run pyside6-designer`. Open and edit the .ui files at `~/src/usdb_syncer_gui/forms`.
+Save in the designer, then re-run usdb_syncer. Do not edit the .py files in the `forms` directory. These are automatically generated and will be overwritten.
 
-# populate virtual environment with dependencies
-pip install --upgrade pip
-pip install -e '.[dev]'
-
-# start GUI
-usdb_syncer
-```
-
-__Note:__ if not setting `core.autocrlf`, git will show all files changed with crlf instead of lf. For details see [docs.github - Global settings for line endings](https://docs.github.com/en/get-started/getting-started-with-git/configuring-git-to-handle-line-endings#global-settings-for-line-endings) and [sciVision - [Fix Git line endings on Windows + Cygwin or WSL](https://www.scivision.dev/git-line-endings-windows-cygwin-wsl/)](https://www.scivision.dev/git-line-endings-windows-cygwin-wsl/)
-
-Fixing broken intellisense in VSCode on Windows, because `venv` cannot be added (as it has no `python.exe`, but a `python` executable from ubuntu) by cloning the project in a different directory on windows, creating the virtual environment just for linking to this environment in the actual project. So on windows above `usdb_syncer` directory
-
-``` cmd
-mkdir usdb_syncer_win
-cd usdb_syncer_win
-git clone {{URL}} .
-
-:: Your Python installation may instead be available under `py` or `python`.
-py -3.10 -m venv venv
-
-:: enter venv
-:: In Windows PowerShell run this instead: `.\venv\Scripts\Activate.ps1`
-.\venv\scripts\activate.bat
-
-pip install --upgrade pip
-
-:: Note: in windows cmd the single quotes raise an error
-pip install -e .[dev]
-```
-
-Then:
-
-- open VSCode in original `usdb_syncer` directory,
-- press `CTRL + SHIFT + P`,
-- enter `Python: Select Interpreter`
-- select `Find...`
-- choose `\path\to\usdb_syncer_win\venv\Scripts\python.exe`
-
-Intellisense should work now
-
-__Note:__ Unfortunately, bear in mind that adding python packages has to happen in both `venv`s to keep intellisense faultless __!!__
+If you want to contribute, see [the github docs](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
