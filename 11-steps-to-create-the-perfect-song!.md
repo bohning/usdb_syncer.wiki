@@ -16,7 +16,8 @@ If this is not the case, you can use the USDX internal editor to automatically s
 If you used a Youtube source, please use the embed-functionality (little YT button at the bottom) and insert the full YT URL (URLS in the youtu.be format do not seem to work, though). Ideally strip the URL of any additional info such as channel, starting time, etc, which are added at the end of the URL, concatenated with &.
 ### 2.2 Other video/audio sites: URL
 For sites other than Youtube, simply comment the full URL. If you want, you can use `<a href=url>url</a>` so that it becomes hyperlinked.
-### 2.3 If you can’t find a audio/video source for your song on Youtube or other sites, then please describe the version you used, e.g. name the album you extracted the audio file from, state the song’s duration in minutes:seconds, etc., so others at least have a chance to get it right.
+### 2.3 No publicly available video/audio source
+If you can’t find a audio/video source for your song on Youtube or other sites, then please describe the version you used, e.g. name the album you extracted the audio file from, state the song’s duration in minutes:seconds, etc., so others at least have a chance to get it right.
 
 ## 3. Insert your audio/video source in the song’s meta tags
 Reuse the URL of the previous step and put it in the song’s meta tags. If your source is audio only, then use `a=`, if it is the source for audio and video, use `v=`. If you used different sources for audio and video, use both `a=` and `v=` (and adjust #VIDEOGAP accordingly, if necessary). If your sources are Youtube-URLs, only use the 11 character id, if it is from Vimeo, use the variable length numerical id, otherwise use the full URL.
