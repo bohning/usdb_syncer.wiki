@@ -27,17 +27,20 @@ If your song is duet, please use `p1={Singer name}` and `p2={Singer name}` to id
 ## 5. Insert a song cover
 Please insert a cover URL for the song. A good place to look is [fanart.tv](https://fanart.tv/), since they only host high quality, square cover images. If you can’t find a cover image there, try Google image search, select "Large" in search filter -> size and only if that fails, select medium or small. For images from fanart.tv, you only need to insert the filename without path, for other sources, use the full URL. Commas (`,`) in the URL must be URL escaped (replace each comma by `%2C`.
 
-## 6. Insert song cover in meta tags
+## 6. Insert an audio sample
+Please insert an audio sample for the song. Apple offers 90 second preview samples (preferred), Spotify and hitparade.ch 30 seconds.
+
+## 7. Insert song cover in meta tags
 Reuse the URL of the previous step and put it in the song’s meta tags.
 
-## 7. Post-processing of cover artwork
+## 8. Post-processing of cover artwork
 In case your cover artwork is not perfect, there are several possibilities to post-process it via meta-tags, e.g. correct rotation (`co-rotate=`), cropping (`co-crop=`), resizing (`co-resize=`) and increasing contrast (`co-contrast=`). I recommend the freeware XnView, but any image processing tool will help you find the correct values for post-processing the cover. Please ensure that the resulting cover is square.
 
-## 8. Add preview timing and medley section to meta tags
+## 9. Add preview timing and medley section to meta tags
 Since the #PREVIEWSTART, #MEDLEYSTARTBEAT and #MEDLEYENDBAT tags get deleted by usdb, you can add this information to the meta tags via `preview={time in seconds, use decimal point}` and `medley={startbeat}-{endbeat}.
 
-## 9. Add song background in meta tags
+## 10. Add song background in meta tags
 Either if the song has no video (e.g. album version) or for users with low-end PCs who have disabled video playback, it is nice to have a suitable background. Again, [fanart.tv](https://fanart.tv/) is a great resource and should be prioritized, but pretty much any URL will do. Commas (`,`) in the URL must be URL escaped (`%2C`).
 
-## 10. Post-processing of background artwork
+## 11. Post-processing of background artwork
 Similar to cover post-processing, the background image can be enhanced by post-processing. Rotation should not be required (currently not implemented), but resizing and cropping is. It is recommended that the aspect ratio of the background image is 16:9.
