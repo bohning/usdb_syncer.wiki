@@ -37,7 +37,7 @@ their allowed values.
 | Medley                     | `medley`      | Integers (beats): `start-end`                                                                                                 | `medley=1512-2789`                                                                                                            |
 | Name of 1. singer (duets)  | `p1`          | Name or e.g. P1                                                                                                               | `p1=Elton John`                                                                                                               |
 | Name of 2. singer (duets)  | `p2`          | Name or e.g. P2                                                                                                               | `p2=Kiki Dee`                                                                                                                 |
-| Tags                       | `tags`      | List of tags, separated by %2C                                                                                                 | `tags=explicit%2Cduet`                                                                                                        |
+| Tags                       | `tags`      | List of tags, separated by `%2C`(comma replacement                                                                                                 | `tags=explicit%2Cduet`                                                                                                        |
 
 
 There are some conventions regarding the meta tags, mainly because of a limited
