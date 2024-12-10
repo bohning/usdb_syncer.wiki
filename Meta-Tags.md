@@ -54,6 +54,6 @@ line length (~255 characters) in USDB:
 
 ## Examples
 
-Lots of songs on USDB already have meta tags. You can look at
+Most songs on USDB already have meta tags. You can look at
 [these](http://usdb.animux.de/index.php?link=list&user=334) for example, to see how they
 work in practice (requires login).
