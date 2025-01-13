@@ -45,11 +45,8 @@ There are some conventions regarding the meta tags:
 1. Links to videos from YouTube or Vimeo and images from <https://fanart.tv> only require an id.
    E.g. if the video URL is `https://www.youtube.com/watch?v=dQw4w9WgXcQ`,
    `v=dQw4w9WgXcQ` is sufficient (and recommended) as a tag.
-2. Special characters in URLs must be escaped according to the table below.
+2. As the comma character (`,`) is used to separate meta tags, it must be escaped with `%2C` if it occurs in URLs.
 
-| Character | Replacement |
-| --------- | ----------- |
-| `,`       | `%2C`       |
 
 ## Examples
 
