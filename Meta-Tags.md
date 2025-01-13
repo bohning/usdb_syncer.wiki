@@ -40,8 +40,7 @@ their allowed values.
 | Name of 2. singer (duets)  | `p2`          | Name or e.g. P2                                                                                                               | `p2=Kiki Dee`                                                                                                                 |
 
 
-There are some conventions regarding the meta tags, mainly because of a limited
-line length (~255 characters) in USDB:
+There are some conventions regarding the meta tags:
 
 1. Links to videos from YouTube or Vimeo and images from <https://fanart.tv> only require an id.
    E.g. if the video URL is `https://www.youtube.com/watch?v=dQw4w9WgXcQ`,
