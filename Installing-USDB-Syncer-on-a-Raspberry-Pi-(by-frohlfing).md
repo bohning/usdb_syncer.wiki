@@ -4,9 +4,6 @@ The guide covers:
 - Fixing installation errors (dbus-python, f-string issue)
 - Resolving missing QtMultimedia backends
 
-
-# Installing USDB Syncer on a Raspberry Pi  
-
 I successfully installed `usdb_syncer` alongside Ultrastar Deluxe on my Raspberry Pi. The setup works perfectly on a Raspberry Pi 4B with 8 GB RAM, running Raspberry Pi OS 64-bit (Debian 12 Bookworm).  
 
 Initially, I met all prerequisites, installing Python 3.12 (latest: 3.12.9) and then `poetry`.  
