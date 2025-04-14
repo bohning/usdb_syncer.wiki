@@ -1,8 +1,8 @@
 The guide covers:
-	•	Installing usdb_syncer on Raspberry Pi OS 64-bit (Debian 12 Bookworm)
-	•	Handling Python and poetry dependencies
-	•	Fixing installation errors (dbus-python, f-string issue)
-	•	Resolving missing QtMultimedia backends
+- Installing usdb_syncer on Raspberry Pi OS 64-bit (Debian 12 Bookworm)
+- Handling Python and poetry dependencies
+- Fixing installation errors (dbus-python, f-string issue)
+- Resolving missing QtMultimedia backends
 
 
 # Installing USDB Syncer on a Raspberry Pi  
