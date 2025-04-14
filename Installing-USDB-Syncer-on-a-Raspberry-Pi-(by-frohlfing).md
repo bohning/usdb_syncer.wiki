@@ -53,21 +53,7 @@ I removed Python 3.12 and `poetry` and decided to take a simpler approach, hopin
    poetry install  
    ```  
 
-6) **Fix SyntaxError on first run:**  
-   Running `poetry run usdb_syncer` failed with:  
-   ```sh
-   SyntaxError: f-string: unmatched '['  
-   ```  
-   Fix: Edit line 257 in `src/usdb_syncer/resource_dl.py`:  
-   ```python
-   f"'{url}' redirects to '{reply.headers["Location"]}'. "  
-   ```  
-   Change it to:  
-   ```python
-   f"'{url}' redirects to '{reply.headers['Location']}'. "  
-   ```  
-
-7) **Fix missing QtMultimedia backends:**  
+6) **Fix missing QtMultimedia backends:**  
    Running `usdb_syncer` now worked but showed this warning:  
    ```sh
    No QtMultimedia backends found. Only QMediaDevices, QAudioDevice, QSoundEffect, QAudioSink, and QAudioSource are available.  
@@ -87,7 +73,7 @@ I removed Python 3.12 and `poetry` and decided to take a simpler approach, hopin
    sudo apt-get install libwebp6 libtiff5 libavformat58 ffmpeg libavcodec58 libswscale5  
    ```  
 
-8) **Run `usdb_syncer`:**  
+7) **Run `usdb_syncer`:**  
    ```sh
    poetry run usdb_syncer  
    ```  
