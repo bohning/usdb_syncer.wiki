@@ -4,6 +4,8 @@ The guide covers:
 - Fixing installation errors (dbus-python, f-string issue)
 - Resolving missing QtMultimedia backends
 
+## First Attempt
+
 I successfully installed `usdb_syncer` alongside Ultrastar Deluxe on my Raspberry Pi. The setup works perfectly on a Raspberry Pi 4B with 8 GB RAM, running Raspberry Pi OS 64-bit (Debian 12 Bookworm).  
 
 Initially, I met all prerequisites, installing Python 3.12 (latest: 3.12.9) and then `poetry`.  
@@ -14,7 +16,7 @@ However, running `poetry install` failed due to an issue with the `dbus-python` 
 
 Unfortunate.  
 
-## Second Attempt  
+## Second Attempt
 
 I removed Python 3.12 and `poetry` and decided to take a simpler approach, hoping that the default Python version on the Raspberry Pi would be sufficient. Spoiler: It was!  
 
