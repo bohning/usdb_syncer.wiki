@@ -29,7 +29,7 @@ If your song is duet, please use `p1={Singer name}` and `p2={Singer name}` to id
 Please insert a cover URL for the song. A good place to look is [fanart.tv](https://fanart.tv/), since they only host high quality, square cover images. If you can’t find a cover image there, try Apple Music via [decoupled.app](https://decoupled.app/itunes-artwork-finder/). If that's unsuccessfull, try [Google image search](https://images.google.com/), select "Large" in search filter -> size and only if that fails, select medium or small. For images from fanart.tv, you only need to insert the filename without path, for other sources, use the full URL. Commas (`,`) in the URL must be URL escaped (replace each comma by `%2C`.
 
 ## 6. Insert an audio sample
-Please insert an audio sample for the song. Apple offers 90 second preview samples (preferred), Spotify and hitparade.ch 30 seconds.
+Please insert an audio sample for the song. Apple offers 90 second preview samples (preferred), Spotify and hitparade.ch 30 seconds. For Apple Music, search the song, then open the Developer tab via F12 (should work in most browsers), select the `Network` tab, play the sample, right click on the sample m4a file and copy the URL.
 
 ## 7. Insert song cover in meta tags
 Reuse the URL of the previous step and put it in the song’s meta tags.
