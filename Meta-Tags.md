@@ -11,8 +11,7 @@ normally be stripped when uploading to USDB.
 ## Creation
 
 Under _Tools_ > _Create Meta Tags_ there is a dialog to help with the writing of meta tags.
-It will guide you through all possible tag values as well as handle URL escaping and shortening.
-It will also automatically shorten URLs if the resulting `#VIDEO` tag would be too long and would be truncated by USDB.
+It will guide you through all possible tag values as well as handle URL escaping.
 
 ## Format
 
