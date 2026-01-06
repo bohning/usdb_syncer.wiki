@@ -12,6 +12,11 @@ The song should have a BPM high enough to allow for good note timings. In genera
 If this is not the case, you can use the USDX internal editor to automatically set it to zero (hit T in the editor, this also fixes line break timings). Alternatively, the UltraStar Manager offers a task to do exactly that. This ensures that the #GAP value truly represents the gap between the beginning of the song and the start of the singing.
 
 ### 1.3 Split all words into (spoken) syllables, insert tildes for repeated vowels or diphtongs
+All words should be split into proper spoken syllables (which may differ from how a word is *hyphenated*), e.g.
+`hi|ding`
+`eve|ry|thing`
+`se|pa|rate` (or `se|parate`, if it's actually pronounced like se|p'rate)
+
 
 ## 2. Put the audio/video source in the song’s comments
 ### 2.1 Youtube: embed
