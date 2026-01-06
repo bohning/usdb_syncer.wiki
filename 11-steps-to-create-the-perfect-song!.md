@@ -16,7 +16,7 @@ All words should be split into proper spoken syllables (which may differ from ho
 `hi|ding`
 `eve|ry|thing`
 `se|pa|rate` (or `se|parate`, if it's actually pronounced like `se|p'rate`)
-
+There are corner cases, e.g. `diffe|rent`, `dif|ferent` and `dif|fe|rent` (if it is actually sung in three syllables).
 
 ## 2. Put the audio/video source in the song’s comments
 ### 2.1 Youtube: embed
