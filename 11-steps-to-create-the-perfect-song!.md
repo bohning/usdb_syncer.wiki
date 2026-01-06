@@ -15,7 +15,7 @@ If this is not the case, you can use the USDX internal editor to automatically s
 All words should be split into proper spoken syllables (which may differ from how a word is *hyphenated*), e.g.
 `hi|ding`
 `eve|ry|thing`
-`se|pa|rate` (or `se|parate`, if it's actually pronounced like se|p'rate)
+`se|pa|rate` (or `se|parate`, if it's actually pronounced like `se|p'rate`)
 
 
 ## 2. Put the audio/video source in the song’s comments
