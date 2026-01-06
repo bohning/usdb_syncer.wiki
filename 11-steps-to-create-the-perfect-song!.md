@@ -14,7 +14,7 @@ If this is not the case, you can use the USDX internal editor to automatically s
 ### 1.3 Split all words into (spoken) syllables, insert tildes for repeated vowels or diphtongs
 All words should be split into proper spoken syllables (which may differ from how a word is *hyphenated*), e.g.
 * `hi|ding`
-* `eve|ry|thing`
+* `eve|ry|thing` (or `ev’|ry|thing`, or `e|ve|ry|thing` if it's sung in four syllables)
 * `se|pa|rate` (or `se|parate`, if it's actually pronounced like `se|p'rate`)
 
 There are corner cases, e.g. `diffe|rent`, `dif|ferent` and `dif|fe|rent` (if it is actually sung in three syllables).
