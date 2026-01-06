@@ -11,6 +11,8 @@ The song should have a BPM high enough to allow for good note timings. In genera
 ### 1.2 Let the first note start at beat 0
 If this is not the case, you can use the USDX internal editor to automatically set it to zero (hit T in the editor, this also fixes line break timings). Alternatively, the UltraStar Manager offers a task to do exactly that. This ensures that the #GAP value truly represents the gap between the beginning of the song and the start of the singing.
 
+### 1.3 Split all words into (spoken) syllables, insert tildes for repeated vowels or diphtongs
+
 ## 2. Put the audio/video source in the song’s comments
 ### 2.1 Youtube: embed
 If you used a Youtube source, please use the embed-functionality (little YT button at the bottom) and insert the full YT URL (URLS in the youtu.be format do not seem to work, though). Ideally strip the URL of any additional info such as channel, starting time, etc, which are added at the end of the URL, concatenated with &.
