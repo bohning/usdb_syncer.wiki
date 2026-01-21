@@ -43,7 +43,18 @@ Hooks are defined in the `hooks` module or in the `gui.hooks` module
 
 Hooks allow an addon to subscribe to a certain event. The syncer will call the addon when this event occurs.
 
-- `gui.hooks.MainWindowDidLoad(usdb_syncer.gui.mw.MainWindow)`: Called when the main window is fully set up. Passes an instance of the main window. This hook is not called if the main window is never created (for example, if the user merely ran `usdb_syncer --version`.
-- `hooks.SongLoaderDidFinish(usdb_syncer.usdb_song.UsdbSong)`: Called when a song has finished downloading. Passes an instance of that songs UsdbSong dataclass.
-- `hooks.GetYtCookies(http.CookieJar)`: Called when the syncer attempts to retry downloading a song with cookies. Passes a cookiejar for addons to write to
-- `hooks.GetUsdbCookies(http.CookieJar)`: Called when the syncer attempts to login to USDB with cookies. Passes a cookiejar for addons to write to
+## `gui.hooks.MainWindowDidLoad(usdb_syncer.gui.mw.MainWindow)`
+Called when the main window is fully set up. Passes an instance of the main window. This hook is not called if the main window is never created (for example, if the user merely ran `usdb_syncer --version`.
+
+This hook is called before the main window is displayed, so that any performance hits here do not affect the responsiveness of the Qt event loop.
+
+## `hooks.SongLoaderDidFinish(usdb_syncer.usdb_song.UsdbSong)`
+Called when a song has finished downloading. Passes an instance of that songs UsdbSong dataclass.
+
+## `hooks.GetYtCookies(http.CookieJar)`
+Called when the syncer attempts to retry downloading a song with cookies. Passes a cookiejar for addons to write to.
+
+## `hooks.GetUsdbCookies(http.CookieJar)`
+Called when the syncer attempts to login to USDB with cookies. Passes a cookiejar for addons to write to.
+
+This hook may be called from the main event loop. It should therefore exit quickly.
