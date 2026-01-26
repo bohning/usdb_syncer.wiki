@@ -60,6 +60,8 @@ Called when the syncer attempts to login to USDB with cookies. Passes a cookieja
 This hook may be called from the main event loop. It should therefore exit quickly.
 
 ## `hooks.DangerouslyUseYtCookies(collections.abc.MutableSet[str])`
+> available since 0.19.0
+
 Called when a youtube download has failed. The syncer checks if the strings in the passed set are in the yt-dlp error message. If so, it retries the download with cookies.
 
 By default, the set contains some error messages so that age restricted videos are retried.
