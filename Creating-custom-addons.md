@@ -52,9 +52,13 @@ This hook is called before the main window is displayed, so that any performance
 Called when a song has finished downloading. Passes an instance of that songs UsdbSong dataclass.
 
 ## `hooks.GetYtCookies(http.CookieJar)`
+> available since 0.19.0
+
 Called when the syncer attempts to retry downloading a song with cookies. Passes a cookiejar for addons to write to.
 
 ## `hooks.GetUsdbCookies(http.CookieJar)`
+> available since 0.19.0
+
 Called when the syncer attempts to login to USDB with cookies. Passes a cookiejar for addons to write to.
 
 This hook may be called from the main event loop. It should therefore exit quickly.
